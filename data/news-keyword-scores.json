@@ -1,0 +1,538 @@
+[
+  {
+    "keyword": "Indicators of Compromise",
+    "score": 10
+  },
+  {
+    "keyword": "APT",
+    "score": 10
+  },
+  {
+    "keyword": "IOCs",
+    "score": 10
+  },
+  {
+    "keyword": "Indicators of Compromise (IOCs)",
+    "score": 10
+  },
+  {
+    "keyword": "Download IoC",
+    "score": 10
+  },
+  {
+    "keyword": "IoC",
+    "score": 10
+  },
+  {
+    "keyword": "Indicators of compromise",
+    "score": 10
+  },
+  {
+    "keyword": "Indicators",
+    "score": 10
+  },
+  {
+    "keyword": "IOC's",
+    "score": 10
+  },
+  {
+    "keyword": "IOFAs",
+    "score": 10
+  },
+  {
+    "keyword": "IOFA Sample",
+    "score": 10
+  },
+  {
+    "keyword": "Індикатори компрометації",
+    "score": 10
+  },
+  {
+    "keyword": "Індикатори кіберзагроз",
+    "score": 10
+  },
+  {
+    "keyword": "Indicadores de compromisso",
+    "score": 10
+  },
+  {
+    "keyword": "Indicadores de compromiso",
+    "score": 10
+  },
+  {
+    "keyword": "Индикаторы компрометации",
+    "score": 10
+  },
+  {
+    "keyword": "침해 지표 (Indicator of Compromise)",
+    "score": 10
+  },
+  {
+    "keyword": "침해 지표",
+    "score": 10
+  },
+  {
+    "keyword": "インディケータ情報",
+    "score": 10
+  },
+  {
+    "keyword": "(IOCs)",
+    "score": 8
+  },
+  {
+    "keyword": "C&C",
+    "score": 8
+  },
+  {
+    "keyword": "IoCs",
+    "score": 8
+  },
+  {
+    "keyword": "IOC",
+    "score": 8
+  },
+  {
+    "keyword": "IOCs",
+    "score": 8
+  },
+  {
+    "keyword": "[.]",
+    "score": 8
+  },
+  {
+    "keyword": "0day",
+    "score": 8
+  },
+  {
+    "keyword": "恶意網域",
+    "score": 8
+  },
+  {
+    "keyword": "c2",
+    "score": 5
+  },
+  {
+    "keyword": "(C2)",
+    "score": 5
+  },
+  {
+    "keyword": "C2 Infrastructure",
+    "score": 5
+  },
+  {
+    "keyword": "C2 URL",
+    "score": 5
+  },
+  {
+    "keyword": "c2 server",
+    "score": 5
+  },
+  {
+    "keyword": "C2 Server",
+    "score": 5
+  },
+  {
+    "keyword": "C&C server",
+    "score": 5
+  },
+  {
+    "keyword": "Infrastructure",
+    "score": 5
+  },
+  {
+    "keyword": "Malicious URI",
+    "score": 5
+  },
+  {
+    "keyword": "Zero-Day",
+    "score": 5
+  },
+  {
+    "keyword": "Malware",
+    "score": 5
+  },
+  {
+    "keyword": "malware",
+    "score": 5
+  },
+  {
+    "keyword": "Trojan",
+    "score": 5
+  },
+  {
+    "keyword": "Trojans",
+    "score": 5
+  },
+  {
+    "keyword": "Ransomware",
+    "score": 5
+  },
+  {
+    "keyword": "spam",
+    "score": 5
+  },
+  {
+    "keyword": "Phishing_URL",
+    "score": 5
+  },
+  {
+    "keyword": "phishing email",
+    "score": 5
+  },
+  {
+    "keyword": "Phishy Business",
+    "score": 5
+  },
+  {
+    "keyword": "(IoCs)",
+    "score": 5
+  },
+  {
+    "keyword": "SHA1",
+    "score": 5
+  },
+  {
+    "keyword": "sha1",
+    "score": 5
+  },
+  {
+    "keyword": "SHA256",
+    "score": 5
+  },
+  {
+    "keyword": "MD5",
+    "score": 5
+  },
+  {
+    "keyword": "md5",
+    "score": 5
+  },
+  {
+    "keyword": "MITRE ATT&CK",
+    "score": 5
+  },
+  {
+    "keyword": "APT组织",
+    "score": 5
+  },
+  {
+    "keyword": "APT攻击",
+    "score": 5
+  },
+  {
+    "keyword": "钓鱼网站",
+    "score": 5
+  },
+  {
+    "keyword": "钓鱼邮件",
+    "score": 5
+  },
+  {
+    "keyword": "勒索软件",
+    "score": 5
+  },
+  {
+    "keyword": "APT后门",
+    "score": 5
+  },
+  {
+    "keyword": "挖矿",
+    "score": 5
+  },
+  {
+    "keyword": "网络钓鱼",
+    "score": 5
+  },
+  {
+    "keyword": "вредоносной активности",
+    "score": 5
+  },
+  {
+    "keyword": "피싱 공격",
+    "score": 5
+  },
+  {
+    "keyword": "Command & Control",
+    "score": 3
+  },
+  {
+    "keyword": "CVE-20",
+    "score": 3
+  },
+  {
+    "keyword": "Malicious Code",
+    "score": 3
+  },
+  {
+    "keyword": "CobaltStrike",
+    "score": 3
+  },
+  {
+    "keyword": "Command and Control",
+    "score": 3
+  },
+  {
+    "keyword": "Cobalt Strike",
+    "score": 3
+  },
+  {
+    "keyword": "Common Vulnerabilities and Exposures",
+    "score": 3
+  },
+  {
+    "keyword": "sandbox",
+    "score": 3
+  },
+  {
+    "keyword": "SSL Certificate",
+    "score": 3
+  },
+  {
+    "keyword": "Malicious Package",
+    "score": 3
+  },
+  {
+    "keyword": "(RAT)",
+    "score": 3
+  },
+  {
+    "keyword": "Malicious Link",
+    "score": 3
+  },
+  {
+    "keyword": "Phishing Websites",
+    "score": 3
+  },
+  {
+    "keyword": "malicious binarie",
+    "score": 3
+  },
+  {
+    "keyword": "Common Vulnerabilities & Exposures",
+    "score": 3
+  },
+  {
+    "keyword": ".dll",
+    "score": 3
+  },
+  {
+    "keyword": "PowerShell",
+    "score": 3
+  },
+  {
+    "keyword": "AveMariaRAT",
+    "score": 3
+  },
+  {
+    "keyword": "malicious domain",
+    "score": 3
+  },
+  {
+    "keyword": "Stealer",
+    "score": 3
+  },
+  {
+    "keyword": "Advanced Persistent Threat",
+    "score": 3
+  },
+  {
+    "keyword": "TrickBot",
+    "score": 3
+  },
+  {
+    "keyword": "SideWinder",
+    "score": 3
+  },
+  {
+    "keyword": ".exe",
+    "score": 3
+  },
+  {
+    "keyword": "shell",
+    "score": 3
+  },
+  {
+    "keyword": "payload",
+    "score": 3
+  },
+  {
+    "keyword": "APT Attack",
+    "score": 3
+  },
+  {
+    "keyword": "Backdoor",
+    "score": 3
+  },
+  {
+    "keyword": "botnet",
+    "score": 3
+  },
+  {
+    "keyword": "trojan horse",
+    "score": 3
+  },
+  {
+    "keyword": "malicious ip",
+    "score": 3
+  },
+  {
+    "keyword": "ATT&CK",
+    "score": 3
+  },
+  {
+    "keyword": "Yara",
+    "score": 3
+  },
+  {
+    "keyword": "恶意IP",
+    "score": 3
+  },
+  {
+    "keyword": "安全实验室",
+    "score": 3
+  },
+  {
+    "keyword": "输出",
+    "score": 3
+  },
+  {
+    "keyword": "放马地址",
+    "score": 3
+  },
+  {
+    "keyword": "挂马地址",
+    "score": 3
+  },
+  {
+    "keyword": "载荷",
+    "score": 3
+  },
+  {
+    "keyword": "恶意邮箱",
+    "score": 3
+  },
+  {
+    "keyword": "后门",
+    "score": 3
+  },
+  {
+    "keyword": "挖矿组织",
+    "score": 3
+  },
+  {
+    "keyword": "服务端",
+    "score": 3
+  },
+  {
+    "keyword": "钓鱼链接",
+    "score": 3
+  },
+  {
+    "keyword": "恶意域名",
+    "score": 3
+  },
+  {
+    "keyword": "挖矿木马",
+    "score": 3
+  },
+  {
+    "keyword": "样本",
+    "score": 3
+  },
+  {
+    "keyword": "通信阶段",
+    "score": 3
+  },
+  {
+    "keyword": "僵尸网络",
+    "score": 3
+  },
+  {
+    "keyword": "横向控制",
+    "score": 3
+  },
+  {
+    "keyword": "伪造",
+    "score": 3
+  },
+  {
+    "keyword": "Indikátory kompromitace",
+    "score": 3
+  },
+  {
+    "keyword": "加密勒索",
+    "score": 3
+  },
+  {
+    "keyword": "加密货币",
+    "score": 3
+  },
+  {
+    "keyword": "恶意软件",
+    "score": 3
+  },
+  {
+    "keyword": "供应链攻击",
+    "score": 3
+  },
+  {
+    "keyword": "钓鱼攻击",
+    "score": 3
+  },
+  {
+    "keyword": "Phishing",
+    "score": 3
+  },
+  {
+    "keyword": "溯源分析",
+    "score": 3
+  },
+  {
+    "keyword": "有效载荷",
+    "score": 3
+  },
+  {
+    "keyword": "ботнета",
+    "score": 3
+  },
+  {
+    "keyword": "SHA-1",
+    "score": 3
+  },
+  {
+    "keyword": "SHA-256",
+    "score": 3
+  },
+  {
+    "keyword": "악성코드",
+    "score": 3
+  },
+  {
+    "keyword": "해킹 조직",
+    "score": 3
+  },
+  {
+    "keyword": "해킹을 하고",
+    "score": 3
+  },
+  {
+    "keyword": "espionage",
+    "score": 3
+  },
+  {
+    "keyword": "Download this PDF",
+    "score": 3
+  },
+  {
+    "keyword": "Download CSV",
+    "score": 3
+  },
+  {
+    "keyword": "위협 분석",
+    "score": 3
+  },
+  {
+    "keyword": "Appendix D: C2",
+    "score": 1
+  }
+]

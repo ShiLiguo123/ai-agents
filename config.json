@@ -1,0 +1,10 @@
+{
+  "api": {
+    "base_url": "https://api.deepseek.com",
+    "api_key": "sk-2b5f66c0776d40a78a28fd1e86c8aadb",
+    "model": "deepseek-chat"
+  },
+  "output_dir": "/home/shi/project_js",
+  "max_crawl_concurrency": 3,
+  "crawl_timeout": 30
+}
